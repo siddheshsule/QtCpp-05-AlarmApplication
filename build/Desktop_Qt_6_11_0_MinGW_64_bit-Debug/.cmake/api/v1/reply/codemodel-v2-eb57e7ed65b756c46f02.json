@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-467c6f5fcb7eeb883099.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "QtCpp-05-AlarmApplication",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "QtCpp-05-AlarmApplication::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-QtCpp-05-AlarmApplication-Debug-2338456cb66b5465ee49.json",
+					"name" : "QtCpp-05-AlarmApplication",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "QtCpp-05-AlarmApplication_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-QtCpp-05-AlarmApplication_autogen-Debug-88d82d068dc30934e6c7.json",
+					"name" : "QtCpp-05-AlarmApplication_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "QtCpp-05-AlarmApplication_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-QtCpp-05-AlarmApplication_autogen_timestamp_deps-Debug-8a98164c52dc35cde219.json",
+					"name" : "QtCpp-05-AlarmApplication_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/siddh/OneDrive/Documents/QtProjects/QtCpp-05-AlarmApplication/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug",
+		"source" : "C:/Users/siddh/OneDrive/Documents/QtProjects/QtCpp-05-AlarmApplication"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
